@@ -2,8 +2,8 @@
 # Homebrew updates this copy (`brew upgrade --cask shellnaga`); the app does not update itself when Homebrew installed
 # it, so the cask has no auto_updates stanza.
 cask "shellnaga" do
-  version "0.3.8"
-  sha256 "46badcb31051cd1227c6961111b845771e6b074a4c939b994b42f58fa437f614"
+  version "0.3.9"
+  sha256 "b584edafe6bf0acda76f284ff27a3dc336ee05ef4d75a37f91edcf86f3a70b10"
 
   url "https://shellnaga.sh/downloads/macos/shellnaga-#{version}-universal.dmg"
   name "Shell'Naga"
